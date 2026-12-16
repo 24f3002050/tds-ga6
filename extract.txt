@@ -1,0 +1,25 @@
+Assignment: 2f1b572d4c3fd9d5b6e8b3cb
+
+Extraction method:
+1. Open the assignment's interactive Daily revenue chart in the browser.
+2. Select each date button D01 through D12 below the chart.
+3. Record the exact whole-dollar value shown in the chart's value display.
+4. Map each displayed value to its matching date code.
+5. Do not estimate values from the plotted line or axis.
+6. Keep the private chart URL, student email, quiz signature/token, and sign-in details out of this file and the public repository.
+
+Transcribed values (USD):
+D01 63623
+D02 34222
+D03 53998
+D04 83531
+D05 37054
+D06 99159
+D07 30639
+D08 15339
+D09 98918
+D10 23437
+D11 60666
+D12 19211
+
+Note: D01 was read from the supplied screenshot. D02–D12 were transcribed from the values supplied in chat. Verify every entry against the live chart before publishing.
